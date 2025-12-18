@@ -1,0 +1,13 @@
+body{
+    background-color: white;
+}
+img{
+    height: 200px;
+    animation-name: roll;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: cubic-bezier(0, 0.01, 1,-0.26);
+}
+@keyframes roll{
+    to{transform: translate(1000px);}
+}
